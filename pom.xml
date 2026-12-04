@@ -159,7 +159,7 @@
                     <imageManagement>
                         <image>
                             <repository>${dockerHubPublic}/cafapi/opensuse-base</repository>
-                            <tag>7.0.6</tag>
+                            <tag>7.0.7</tag>
                             <digest>sha256:c7a50e795f47c0321b11b65c678c36f5b886cc0b83c35e5401c2a6f465b93078</digest>
                         </image>
                         <image>
